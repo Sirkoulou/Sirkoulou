@@ -37,6 +37,11 @@ jobs:
           EXCLUDE_REPOS: UbuntuWallpapers,deep-link-verification,sirkoulou.github.io-,Sirkoulou
           AUTO_PUSH: false
 
+      - name: Prepare dist directory
+        run: |
+          sudo chown -R "$(id -u):$(id -g)" "$GITHUB_WORKSPACE"
+          mkdir -p dist/profile-summary-card-output
+
       - name: Generate Contribution Snake SVG
         uses: Platane/snk@v3.5.0
         with:
@@ -48,6 +53,7 @@ jobs:
 
       - name: Collect generated assets into dist
         run: |
+          sudo chown -R "$(id -u):$(id -g)" "$GITHUB_WORKSPACE"
           mkdir -p dist/profile-summary-card-output
           cp -r profile-summary-card-output/* dist/profile-summary-card-output/
           ls -la dist dist/profile-summary-card-output/tokyonight

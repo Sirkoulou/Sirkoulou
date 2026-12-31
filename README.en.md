@@ -204,14 +204,6 @@ These SVG cards are **automatically rebuilt every day** by [`.github/workflows/p
 
 ---
 
-## <img src="assets/icons/settings.svg" width="20" height="20" alt="" /> Repository Automations
-
-| Workflow | Purpose | Trigger |
-| :--- | :--- | :--- |
-| [`profile-build.yml`](.github/workflows/profile-build.yml) | Generates GitHub summary cards (`tokyonight`) and the light/dark contribution snake SVG, then publishes them to the `output` branch. | `push` (`main`), daily (`00:00 UTC`), manual |
-| [`ci-validate.yml`](.github/workflows/ci-validate.yml) | Validates workflow YAML syntax, HTML/Markdown integrity of `README.md` and `README.en.md`, and badge/link reachability via [`scripts/validate_profile.py`](scripts/validate_profile.py). | `push` (`main`), `pull_request`, manual |
-
----
 
 <div align="center">
 

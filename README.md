@@ -204,14 +204,6 @@ Ces cartes SVG sont **générées automatiquement chaque jour** via le workflow 
 
 ---
 
-## <img src="assets/icons/settings.svg" width="20" height="20" alt="" /> Automatisations du dépôt
-
-| Workflow | Rôle | Déclencheur |
-| :--- | :--- | :--- |
-| [`profile-build.yml`](.github/workflows/profile-build.yml) | Génère les cartes de résumé GitHub (`tokyonight`) et le snake SVG (clair/sombre), puis les publie sur la branche `output`. | `push` (`main`), quotidien (`00:00 UTC`), manuel |
-| [`ci-validate.yml`](.github/workflows/ci-validate.yml) | Vérifie la syntaxe YAML des workflows, la validité HTML/Markdown de `README.md` et `README.en.md` ainsi que l'accessibilité des badges et liens via [`scripts/validate_profile.py`](scripts/validate_profile.py). | `push` (`main`), `pull_request`, manuel |
-
----
 
 <div align="center">
 
