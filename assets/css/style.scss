@@ -81,85 +81,6 @@ body {
   margin: 0;
 }
 
-/* About Me: 2-column expertise cards */
-.main-content .about-grid ul {
-  display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 1rem;
-  list-style: none;
-  padding: 0;
-  margin: 1.25rem 0;
-}
-
-.main-content .about-grid li {
-  display: flex;
-  flex-direction: column;
-  gap: 0.45rem;
-  background: #1a1b27;
-  border: 1px solid #292e42;
-  border-left: 4px solid #70a5fd;
-  border-radius: 10px;
-  padding: 1rem 1.2rem;
-  margin: 0;
-  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.25);
-  transition: transform 0.15s ease, box-shadow 0.15s ease, border-color 0.15s ease;
-}
-
-.main-content .about-grid li:hover {
-  transform: translateY(-2px);
-  border-color: #3b4261;
-  box-shadow: 0 8px 18px rgba(0, 0, 0, 0.35);
-}
-
-.main-content .about-grid li strong:first-child {
-  display: block;
-  color: #ffffff;
-  font-size: 1.04rem;
-  margin-bottom: 0.1rem;
-}
-
-/* About Me: current focus & contact callout */
-.main-content .about-focus {
-  background: #1a1b27;
-  border: 1px solid #292e42;
-  border-left: 4px solid #38bdae;
-  border-radius: 10px;
-  padding: 0.9rem 1.25rem;
-  margin: 1.25rem 0;
-}
-
-.main-content .about-focus ul {
-  display: grid;
-  grid-template-columns: 1.3fr 1fr;
-  gap: 0.75rem 1.5rem;
-  align-items: center;
-  list-style: none;
-  margin: 0;
-  padding: 0;
-}
-
-.main-content .about-focus li {
-  margin: 0;
-}
-
-.main-content .about-focus li:last-child a {
-  display: inline-block;
-  background: #24283b;
-  border: 1px solid #3b4261;
-  border-radius: 6px;
-  padding: 0.18rem 0.65rem;
-  margin-left: 0.3rem;
-  font-size: 0.88rem;
-  text-decoration: none;
-  transition: background-color 0.15s ease, border-color 0.15s ease;
-}
-
-.main-content .about-focus li:last-child a:hover {
-  background: #2f354d;
-  border-color: #70a5fd;
-  text-decoration: none;
-}
-
 /* Featured Projects table */
 .main-content .projects-table {
   width: 100%;
@@ -224,8 +145,7 @@ body {
   white-space: nowrap;
 }
 
-.main-content .projects-table code,
-.main-content .about-grid code {
+.main-content .projects-table code {
   display: inline-block;
   background: #24283b;
   color: #7aa2f7;
@@ -250,10 +170,5 @@ body {
 @media (max-width: 768px) {
   .main-content {
     padding: 1.25rem 1rem;
-  }
-
-  .main-content .about-grid ul,
-  .main-content .about-focus ul {
-    grid-template-columns: 1fr;
   }
 }

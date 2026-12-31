@@ -56,27 +56,10 @@
 
 > *"The one that does not evolve disappears"*
 
-Développeur **Full-Stack, Mobile & IA**, je conçois des solutions complètes, rapides et orientées terrain :
+Développeur **Full-Stack, Mobile & IA**, je conçois des applications web, mobiles, IA locale (RAG) et logiciels natifs Linux.
 
-<div class="about-grid" markdown="1">
-
-- **IA & Backend** Assistants documentaires RAG sécurisés, streaming & exports PDF/Excel
-  `FastAPI` `Ollama` `ChromaDB` `RBAC`
-- **Web & Mobile** Applications web et mobiles multiplateformes modernes
-  `Next.js` `TypeScript` `Flutter` `Supabase`
-- **Desktop Linux** Logiciels natifs légers et autonomes sous Linux
-  `C GNU17` `GTK4` `Libadwaita` `SQLite3`
-- **DevOps & CI/CD** Automatisation, pipelines et déploiement conteneurisé
-  `GitHub Actions` `Docker` `Make` `Bash`
-
-</div>
-
-<div class="about-focus" markdown="1">
-
-- **Focus actuel** : [**oneline-store**](https://github.com/Sirkoulou/oneline-store) *(bientôt)* · [**AI-Agent-For-Entreprise**](https://github.com/Sirkoulou/AI-Agent-For-Entreprise)
-- **Contact** : [**Portfolio**](https://sirkoulou-tau.vercel.app/) [**LinkedIn**](https://www.linkedin.com/in/sirkoulou-d-sylvestre-5ab2633a7) [**Email**](mailto:sirkoulou00@gmail.com)
-
-</div>
+- **En ce moment** : [**oneline-store**](https://github.com/Sirkoulou/oneline-store) *(bientôt)* · [**AI-Agent-For-Entreprise**](https://github.com/Sirkoulou/AI-Agent-For-Entreprise)
+- **Contact** : [**Portfolio**](https://sirkoulou-tau.vercel.app/) · [**LinkedIn**](https://www.linkedin.com/in/sirkoulou-d-sylvestre-5ab2633a7) · [**sirkoulou00@gmail.com**](mailto:sirkoulou00@gmail.com)
 
 ---
 
@@ -155,7 +138,7 @@ Développeur **Full-Stack, Mobile & IA**, je conçois des solutions complètes, 
 
 | Projet | Description | Stack principale | Liens |
 | :--- | :--- | :--- | :--- |
-| **oneline-store** *(bientôt sur GitHub)* | Socle e-commerce full-stack moderne : gestion catalogue/comptes/rôles avec Better Auth, montants XAF en entiers, stockage objet S3/MinIO, emails transactionnels (Resend/Mailpit), export PDF, tests unitaires & E2E. | `Next.js 16` `React 19` `TypeScript` `Tailwind v4` `shadcn/ui` `Prisma 7` `PostgreSQL` `Better Auth` `Vitest` `Playwright` `Docker` | [Repo (bientôt)](https://github.com/Sirkoulou/oneline-store) |
+| **oneline-store** *(bientôt sur GitHub)* | Socle e-commerce full-stack moderne : gestion catalogue/comptes/rôles avec Better Auth, montants XAF en entiers, stockage objet S3/MinIO, emails transactionnels (Resend/Mailpit), export PDF, tests unitaires & E2E. | `Next.js 16` `React 19` `TypeScript` `Tailwind v4` `shadcn/ui` `Prisma 7` `PostgreSQL` `Better Auth` `Vitest` `Playwright` `Docker` | [Repo](https://github.com/Sirkoulou/oneline-store) · [Fiche](https://sirkoulou-tau.vercel.app/) |
 | **AI-Agent-For-Entreprise** | Assistant IA interne (RAG) avec streaming Ollama, recherche hybride (ChromaDB + BM25), contrôle d'accès par rôles (RBAC), export de rapports PDF/Excel et interface bilingue FR/EN. | `TypeScript` `Next.js` `Python` `FastAPI` `Ollama` `ChromaDB` `Docker` | [Repo](https://github.com/Sirkoulou/AI-Agent-For-Entreprise) · [Fiche](https://sirkoulou-tau.vercel.app/projets/assistant-ia-interne) |
 | **Zink · Plateforme Link-in-Bio** | Plateforme Link-in-Bio sur mesure : éditeur visuel avec aperçu en direct et glisser-déposer, 6 thèmes, stats d'audience (visiteurs, clics, pays), QR code téléchargeable et auth Email/Google. | `Next.js 15` `TypeScript` `Tailwind CSS` `Framer Motion` `Supabase (RLS)` `Recharts` `QRCode` | [Démo](https://zink-plum.vercel.app/) · [Fiche](https://sirkoulou-tau.vercel.app/projets/zink) |
 | **Boutique en ligne · E-commerce** | Boutique e-commerce complète : catalogue filtrable, favoris, panier avec codes promo, checkout en 3 étapes, espace client et back-office d'administration. | `Next.js 14` `React 18` `TypeScript` `CSS` `localStorage` | [Fiche](https://sirkoulou-tau.vercel.app/projets/boutique-en-ligne) |
