@@ -1,0 +1,64 @@
+name: Profile Build
+
+on:
+  push:
+    branches:
+      - main
+  schedule:
+    # Rebuild daily at 00:00 UTC
+    - cron: "0 0 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: profile-build-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  build-profile-assets:
+    name: Build Stats Cards & Snake SVG
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v7.0.1
+
+      - name: Generate GitHub Profile Summary Cards
+        uses: vn7n24fzkq/github-profile-summary-cards@v0.14.0
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        with:
+          USERNAME: ${{ github.repository_owner }}
+          THEME: tokyonight
+          UTC_OFFSET: "1"
+          EXCLUDE_REPOS: UbuntuWallpapers,deep-link-verification,sirkoulou.github.io-,Sirkoulou
+          AUTO_PUSH: false
+
+      - name: Generate Contribution Snake SVG
+        uses: Platane/snk@v3.5.0
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          github_token: ${{ secrets.GITHUB_TOKEN }}
+          outputs: |
+            dist/github-snake.svg
+            dist/github-snake-dark.svg?palette=github-dark
+
+      - name: Collect generated assets into dist
+        run: |
+          mkdir -p dist/profile-summary-card-output
+          cp -r profile-summary-card-output/* dist/profile-summary-card-output/
+          ls -la dist dist/profile-summary-card-output/tokyonight
+
+      - name: Publish assets to output branch
+        uses: crazy-max/ghaction-github-pages@v5.1.0
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        with:
+          target_branch: output
+          build_dir: dist
+          keep_history: false
+          jekyll: false
+          commit_message: "chore: update automated profile stats and snake SVGs"
