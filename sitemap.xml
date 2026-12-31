@@ -1,13 +1,9 @@
----
-layout: nil
-permalink: /sitemap.xml
----
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>{{ site.url }}{{ site.baseurl }}/</loc>
+    <loc>https://sirkoulou.github.io/Sirkoulou/</loc>
   </url>
   <url>
-    <loc>{{ site.url }}{{ site.baseurl }}/README.en.html</loc>
+    <loc>https://sirkoulou.github.io/Sirkoulou/README.en.html</loc>
   </url>
 </urlset>
