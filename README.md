@@ -58,12 +58,21 @@
 
 Développeur passionné par la conception de solutions **complètes, robustes et orientées terrain**, j'évolue entre l'**ingénierie IA locale (RAG)**, le développement **web & mobile multiplateforme** et la création de **logiciels desktop natifs Linux**.
 
-- **IA & Backend** : Conception d'assistants documentaires RAG sécurisés (**FastAPI**, **Ollama**, **ChromaDB**, **RBAC**, streaming & génération de rapports PDF/Excel).
-- **Web & Mobile** : Applications modernes et multiplateformes (**Next.js**, **TypeScript**, **Flutter**, **Node.js/Express**, **Supabase**, **Firebase**).
-- **Systèmes & Desktop Linux** : Applications natives rapides et autonomes (**C GNU17**, **GTK4 / Libadwaita**, **SQLite3**, **Cairo**).
-- **Automatisation & Conteneurisation** : Pipelines **GitHub Actions**, orchestrations **Docker Compose**, et scripts **Shell / Make**.
+<div class="about-grid" markdown="1">
+
+- **IA & Backend** Conception d'assistants documentaires RAG sécurisés (`FastAPI`, `Ollama`, `ChromaDB`, `RBAC`, streaming & génération de rapports PDF/Excel).
+- **Web & Mobile** Applications modernes et multiplateformes (`Next.js`, `TypeScript`, `Flutter`, `Node.js/Express`, `Supabase`, `Firebase`).
+- **Systèmes & Desktop Linux** Applications natives rapides et autonomes (`C GNU17`, `GTK4 / Libadwaita`, `SQLite3`, `Cairo`).
+- **Automatisation & Conteneurisation** Pipelines `GitHub Actions`, orchestrations `Docker Compose` et scripts `Shell / Make`.
+
+</div>
+
+<div class="about-focus" markdown="1">
+
 - **En ce moment** : Développement de [**oneline-store**](https://github.com/Sirkoulou/oneline-store) *(bientôt sur GitHub)*, perfectionnement de [**AI-Agent-For-Entreprise**](https://github.com/Sirkoulou/AI-Agent-For-Entreprise) et projets présentés sur mon [**portfolio**](https://sirkoulou-tau.vercel.app/).
 - **Me contacter** : [**Portfolio**](https://sirkoulou-tau.vercel.app/) · [**LinkedIn**](https://www.linkedin.com/in/sirkoulou-d-sylvestre-5ab2633a7) · [**sirkoulou00@gmail.com**](mailto:sirkoulou00@gmail.com)
+
+</div>
 
 ---
 
@@ -138,6 +147,8 @@ Développeur passionné par la conception de solutions **complètes, robustes et
 
 <br />
 
+<div class="projects-table" markdown="1">
+
 | Projet | Description | Stack principale | Liens |
 | :--- | :--- | :--- | :--- |
 | **oneline-store** *(bientôt sur GitHub)* | Socle e-commerce full-stack moderne : gestion catalogue/comptes/rôles avec Better Auth, montants XAF en entiers, stockage objet S3/MinIO, emails transactionnels (Resend/Mailpit), export PDF, tests unitaires & E2E. | `Next.js 16` `React 19` `TypeScript` `Tailwind v4` `shadcn/ui` `Prisma 7` `PostgreSQL` `Better Auth` `Vitest` `Playwright` `Docker` | [Repo (bientôt)](https://github.com/Sirkoulou/oneline-store) |
@@ -146,6 +157,8 @@ Développeur passionné par la conception de solutions **complètes, robustes et
 | **Boutique en ligne · E-commerce** | Boutique e-commerce complète : catalogue filtrable, favoris, panier avec codes promo, checkout en 3 étapes, espace client et back-office d'administration. | `Next.js 14` `React 18` `TypeScript` `CSS` `localStorage` | [Fiche](https://sirkoulou-tau.vercel.app/projets/boutique-en-ligne) |
 | **up2School_ · UY1-Lib** | Plateforme académique multiplateforme (Android, iOS, Desktop) de cours, annonces et événements universitaires, consultation hors ligne, lecteur PDF/images et CinetPay. | `Flutter` `Dart` `Node.js` `Express` `Supabase` `Firebase` `S3` | [Repo](https://github.com/Sirkoulou/up2School_) · [Fiche](https://sirkoulou-tau.vercel.app/projets/up2school) |
 | **storeKeeperPro** | Application de bureau Linux native de gestion de stock, point de vente et facturation PDF (modes clair/sombre, TVA paramétrable, base SQLite embarquée). | `C` `GTK4` `Libadwaita` `SQLite3` `Cairo` `Makefile` | [Repo](https://github.com/Sirkoulou/storeKeeperPro) |
+
+</div>
 
 > **Plus de réalisations** : retrouvez l'ensemble des projets et études de cas sur [**sirkoulou-tau.vercel.app**](https://sirkoulou-tau.vercel.app/).
 
