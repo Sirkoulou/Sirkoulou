@@ -58,7 +58,7 @@
 
 Développeur **Full-Stack, Mobile & IA**, je conçois des applications web, mobiles, IA locale (RAG) et logiciels natifs Linux.
 
-- **En ce moment** : [**oneline-store**](https://github.com/Sirkoulou/oneline-store) *(bientôt)* · [**AI-Agent-For-Entreprise**](https://github.com/Sirkoulou/AI-Agent-For-Entreprise)
+- **En ce moment** : [**oneline-store**](https://github.com/Sirkoulou/oneline-store) · [**AI-Agent-For-Entreprise**](https://github.com/Sirkoulou/AI-Agent-For-Entreprise)
 - **Contact** : [**Portfolio**](https://sirkoulou-tau.vercel.app/) · [**LinkedIn**](https://www.linkedin.com/in/sirkoulou-d-sylvestre-5ab2633a7) · [**sirkoulou00@gmail.com**](mailto:sirkoulou00@gmail.com)
 
 ---

@@ -58,7 +58,7 @@
 
 **Full-Stack, Mobile & AI** developer building web, mobile, local AI (RAG), and native Linux desktop applications.
 
-- **Currently** : [**oneline-store**](https://github.com/Sirkoulou/oneline-store) *(soon)* · [**AI-Agent-For-Entreprise**](https://github.com/Sirkoulou/AI-Agent-For-Entreprise)
+- **Currently** : [**oneline-store**](https://github.com/Sirkoulou/oneline-store) · [**AI-Agent-For-Entreprise**](https://github.com/Sirkoulou/AI-Agent-For-Entreprise)
 - **Contact** : [**Portfolio**](https://sirkoulou-tau.vercel.app/) · [**LinkedIn**](https://www.linkedin.com/in/sirkoulou-d-sylvestre-5ab2633a7) · [**sirkoulou00@gmail.com**](mailto:sirkoulou00@gmail.com)
 
 ---
