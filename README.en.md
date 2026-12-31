@@ -69,7 +69,7 @@ I am a developer focused on building **complete, reliable, real-world software**
 
 ## <img src="assets/icons/layers.svg" width="20" height="20" alt="" /> Tech Stack
 
-<div align="center">
+<div align="center" markdown="1">
 
 ### Languages
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
@@ -205,7 +205,7 @@ These SVG cards are **automatically rebuilt every day** by [`.github/workflows/p
 ---
 
 
-<div align="center">
+<div align="center" markdown="1">
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:70a5fd,50:24283b,100:1a1b27&height=110&section=footer" alt="Footer" width="100%" />
 
