@@ -56,21 +56,25 @@
 
 > *"The one that does not evolve disappears"*
 
-Développeur passionné par la conception de solutions **complètes, robustes et orientées terrain**, j'évolue entre l'**ingénierie IA locale (RAG)**, le développement **web & mobile multiplateforme** et la création de **logiciels desktop natifs Linux**.
+Développeur **Full-Stack, Mobile & IA**, je conçois des solutions complètes, rapides et orientées terrain :
 
 <div class="about-grid" markdown="1">
 
-- **IA & Backend** Conception d'assistants documentaires RAG sécurisés (`FastAPI`, `Ollama`, `ChromaDB`, `RBAC`, streaming & génération de rapports PDF/Excel).
-- **Web & Mobile** Applications modernes et multiplateformes (`Next.js`, `TypeScript`, `Flutter`, `Node.js/Express`, `Supabase`, `Firebase`).
-- **Systèmes & Desktop Linux** Applications natives rapides et autonomes (`C GNU17`, `GTK4 / Libadwaita`, `SQLite3`, `Cairo`).
-- **Automatisation & Conteneurisation** Pipelines `GitHub Actions`, orchestrations `Docker Compose` et scripts `Shell / Make`.
+- **IA & Backend** Assistants documentaires RAG sécurisés, streaming & exports PDF/Excel
+  `FastAPI` `Ollama` `ChromaDB` `RBAC`
+- **Web & Mobile** Applications web et mobiles multiplateformes modernes
+  `Next.js` `TypeScript` `Flutter` `Supabase`
+- **Desktop Linux** Logiciels natifs légers et autonomes sous Linux
+  `C GNU17` `GTK4` `Libadwaita` `SQLite3`
+- **DevOps & CI/CD** Automatisation, pipelines et déploiement conteneurisé
+  `GitHub Actions` `Docker` `Make` `Bash`
 
 </div>
 
 <div class="about-focus" markdown="1">
 
-- **En ce moment** : Développement de [**oneline-store**](https://github.com/Sirkoulou/oneline-store) *(bientôt sur GitHub)*, perfectionnement de [**AI-Agent-For-Entreprise**](https://github.com/Sirkoulou/AI-Agent-For-Entreprise) et projets présentés sur mon [**portfolio**](https://sirkoulou-tau.vercel.app/).
-- **Me contacter** : [**Portfolio**](https://sirkoulou-tau.vercel.app/) · [**LinkedIn**](https://www.linkedin.com/in/sirkoulou-d-sylvestre-5ab2633a7) · [**sirkoulou00@gmail.com**](mailto:sirkoulou00@gmail.com)
+- **Focus actuel** : [**oneline-store**](https://github.com/Sirkoulou/oneline-store) *(bientôt)* · [**AI-Agent-For-Entreprise**](https://github.com/Sirkoulou/AI-Agent-For-Entreprise)
+- **Contact** : [**Portfolio**](https://sirkoulou-tau.vercel.app/) [**LinkedIn**](https://www.linkedin.com/in/sirkoulou-d-sylvestre-5ab2633a7) [**Email**](mailto:sirkoulou00@gmail.com)
 
 </div>
 

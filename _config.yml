@@ -1,4 +1,11 @@
 theme: jekyll-theme-cayman
 title: Sirkoulou
 description: Full-Stack, Mobile & AI Developer
+lang: fr
+url: https://sirkoulou.github.io
+baseurl: /Sirkoulou
 markdown: kramdown
+
+plugins:
+  - jekyll-seo-tag
+  - jekyll-sitemap

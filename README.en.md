@@ -56,21 +56,25 @@
 
 > *"The one that does not evolve disappears"*
 
-I am a developer focused on building **complete, reliable, real-world software**, working across **local AI engineering (RAG)**, **cross-platform web & mobile apps**, and **native Linux desktop applications**.
+**Full-Stack, Mobile & AI** developer building complete, fast, real-world software:
 
 <div class="about-grid" markdown="1">
 
-- **AI & Backend** Designing secure internal RAG assistants (`FastAPI`, `Ollama`, `ChromaDB`, `RBAC`, streaming responses & PDF/Excel report generation).
-- **Web & Mobile** Building modern cross-platform applications (`Next.js`, `TypeScript`, `Flutter`, `Node.js/Express`, `Supabase`, `Firebase`).
-- **Systems & Linux Desktop** Crafting fast, self-contained native desktop apps (`C GNU17`, `GTK4 / Libadwaita`, `SQLite3`, `Cairo`).
-- **Automation & Containers** Setting up `GitHub Actions` pipelines, `Docker Compose` deployments, and `Shell / Make` tooling.
+- **AI & Backend** Secure internal RAG assistants, streaming & PDF/Excel reports
+  `FastAPI` `Ollama` `ChromaDB` `RBAC`
+- **Web & Mobile** Modern cross-platform web and mobile applications
+  `Next.js` `TypeScript` `Flutter` `Supabase`
+- **Linux Desktop** Fast, self-contained native Linux applications
+  `C GNU17` `GTK4` `Libadwaita` `SQLite3`
+- **DevOps & CI/CD** Automation, pipelines & containerized deployments
+  `GitHub Actions` `Docker` `Make` `Bash`
 
 </div>
 
 <div class="about-focus" markdown="1">
 
-- **Currently working on**: Building [**oneline-store**](https://github.com/Sirkoulou/oneline-store) *(coming soon on GitHub)*, evolving [**AI-Agent-For-Entreprise**](https://github.com/Sirkoulou/AI-Agent-For-Entreprise), and shipping custom products showcased on my [**portfolio**](https://sirkoulou-tau.vercel.app/).
-- **Get in touch**: [**Portfolio**](https://sirkoulou-tau.vercel.app/) · [**LinkedIn**](https://www.linkedin.com/in/sirkoulou-d-sylvestre-5ab2633a7) · [**sirkoulou00@gmail.com**](mailto:sirkoulou00@gmail.com)
+- **Current focus**: [**oneline-store**](https://github.com/Sirkoulou/oneline-store) *(soon)* · [**AI-Agent-For-Entreprise**](https://github.com/Sirkoulou/AI-Agent-For-Entreprise)
+- **Contact**: [**Portfolio**](https://sirkoulou-tau.vercel.app/) [**LinkedIn**](https://www.linkedin.com/in/sirkoulou-d-sylvestre-5ab2633a7) [**Email**](mailto:sirkoulou00@gmail.com)
 
 </div>
 
